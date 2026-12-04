@@ -765,6 +765,15 @@ function trustBar(t) {
  * ARE the top-level sections under the h1, so they must be h2 or the page
  * skips a level.
  */
+/** "Who is it for" block, shared by the homepage and the lessons page. */
+const whoForSection = (w) => w ? `<section class="section" id="voor-wie">
+  <div class="wrap">
+    <div class="section-head center reveal"><p class="eyebrow">${w.eyebrow}</p><h2 class="section-title" style="margin-inline:auto">${w.title}</h2><p class="lead" style="margin-inline:auto">${w.lead}</p></div>
+    <div class="philo-grid">${w.points.map(pt => `<div class="extra-card reveal"><h3>${pt.h}</h3><p>${pt.p}</p></div>`).join('')}</div>${w.note ? `
+    <p class="lessons-note reveal" style="margin-top:1.3rem"><span>🗣️</span><span>${w.note}</span></p>` : ''}
+  </div>
+</section>` : '';
+
 function lessonCards(u, cards, level = 3) {
   return cards.map((c, i) => `<article class="lesson-card reveal">
       <div class="lesson-pic">${picture(u, c.img, { role: 'card', alt: c.alt })}</div>
@@ -828,6 +837,7 @@ const R = {
   </div>
 </section>
 ${trustBar(t)}
+${whoForSection(t.whoFor)}
 <section class="section" id="filosofie">
   <div class="wrap">
     <div class="section-head center reveal"><p class="eyebrow">${t.philosophy.eyebrow}</p><h2 class="section-title" style="margin-inline:auto">${t.philosophy.title}</h2><p class="lead" style="margin-inline:auto">${t.philosophy.lead}</p></div>
@@ -906,6 +916,7 @@ ${reviewsSection(t, lang)}
   lessons(u, t, ui) {
     return `
 <section class="page-hero"><div class="wrap"><div class="ph-copy reveal"><p class="eyebrow">${t.eyebrow}</p><h1>${t.h1html}</h1><p class="lead">${t.lead}</p><div class="hero-cta"><a class="btn btn--primary" href="${u.contact}">${t.cta1}</a><a class="btn btn--ghost" href="${u.wa}" target="_blank" rel="noopener">${t.cta2}</a></div><p class="we-speak">We speak <span aria-hidden="true">🇫🇷 🇳🇱 🇩🇪 🇬🇧 🇪🇸</span></p></div></div></section>
+${whoForSection(t.whoFor)}
 <section class="section"><div class="wrap"><div class="lessons-grid">
   ${lessonCards(u, t.cards, 2)}
 </div><p class="lessons-note reveal"><span>💡</span><span>${t.note}</span></p></div></section>
