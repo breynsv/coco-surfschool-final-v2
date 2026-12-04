@@ -5,6 +5,14 @@ const CARDS = [
   { img: 'lesson-prive.jpg', alt: 'Eine Surferin auf einer schönen grünen Welle', title: 'Privatkurs', from: 'ab 130 €', p: 'Ein Kurs nur für dich, zu zweit, mit der Familie oder mit Freunden. Ein Coach, der sich voll auf deinen Fortschritt konzentriert.', chips: ['Deine eigene Gruppe · 1–7', '±2 Std. gesamt', 'Maßgeschneidert'] },
   { img: 'lesson-team.jpg', alt: 'Kollegen gehen mit ihren Boards zum Ozean', title: 'Firmen &amp; Teambuilding', from: 'auf Anfrage', p: 'Ein sportlicher Ausflug mit den Kollegen! Teamgeist, Stressabbau, Lächeln und Spaß garantiert.', chips: ['Auf Anfrage', 'Zusammenhalt'] },
 ];
+const WHO = { eyebrow: 'Für wen?', title: 'Ein Kurs für jedes Niveau und jedes Alter', lead: 'Vom ersten Kurs bis zum Feinschliff: Annelies passt den Kurs an dein Niveau an.', points: [
+  { h: 'Anfänger', p: 'Noch nie auf einem Brett gestanden? Wir starten am Strand und begleiten dich ab deiner ersten Welle.' },
+  { h: 'Fortgeschrittene', p: 'Technik, Manöver, Geschwindigkeit aufbauen und Positionierung im Line-up. Auf Wunsch mit Video-Coaching.' },
+  { h: 'Kinder', p: 'Kinder ab 6 Jahren, je nach Kind. Neoprenanzüge gibt es ab Größe 6 Jahre.' },
+  { h: 'Erwachsene', p: 'Zum Surfenlernen ist man nie zu alt. Tempo und Übungen passen wir an dich an.' },
+  { h: 'Familien', p: 'Kinder können gleichzeitig mit ihren Eltern Unterricht nehmen, wenn die Eltern ebenfalls einen Kurs buchen.' },
+  { h: 'Privatkurse', p: 'Ein Kurs nur für dich, zu zweit, mit der Familie oder mit Freunden.' },
+], note: '<strong>Unterricht auch auf Deutsch</strong> — sowie auf Niederländisch, Französisch, Englisch und Spanisch.' };
 export default {
   waText: 'Hallo Coco Surf School, ich möchte gerne einen Surfkurs buchen.',
   ui: {
@@ -14,8 +22,9 @@ export default {
   },
   pages: {
     home: {
-      title: 'Coco Surf School — Surfen lernen in Hossegor &amp; Seignosse',
-      desc: 'Surfschule in Seignosse &amp; Hossegor, Frankreich. Kurse in kleinen Gruppen von max. 6 Personen, ruhig und individuell, Board und Neoprenanzug inklusive.',
+      whoFor: WHO,
+      title: 'Surfcamp &amp; Surfkurse Seignosse/Hossegor | Coco Surf School',
+      desc: 'Surfcamp &amp; Surfschule in Seignosse &amp; Hossegor, Frankreich. Kleine Gruppen (max. 6), Unterricht auch auf Deutsch, Board und Neoprenanzug inklusive.',
       jsonld: { '@context': 'https://schema.org', '@type': 'SportsActivityLocation', name: 'Coco Surf School', description: 'Surfschule in Seignosse und Hossegor (Landes, Frankreich), Kurse in kleinen Gruppen von maximal 6 Personen.', url: 'https://www.coco-surfschool.com/de/', telephone: '+33647454265', email: 'cocobosurfschool@gmail.com', priceRange: '€40–€310', areaServed: ['Seignosse', 'Hossegor', 'Capbreton', 'Les Landes'], address: { '@type': 'PostalAddress', addressLocality: 'Seignosse', addressRegion: 'Landes', postalCode: '40510', addressCountry: 'FR' } },
       hero: { eyebrow: 'Mobile Surfschule · Landes, Frankreich', h1: 'Deine Surfschule in <em>Seignosse, Hossegor &amp; Capbreton</em>', lead: 'Kurse, Camps und Coaching für jedes Alter, von Kindern bis Erwachsenen — vom Anfänger bis zum Fortgeschrittenen, in der kleinen Gruppe, privat oder im Gruppenkurs. Begleitet von diplomierten Coaches, Board und Neoprenanzug inklusive. Willst du das Surfen wirklich lernen? Buch ein 5-Tage-Surfcamp!', cta1: 'Kurs buchen', cta2: 'Preise ansehen', cta3: 'Surfcamp buchen', facts: [{ b: '6', s: 'max. / Gruppe' }, { b: '±2 Std.', s: 'pro Kurs (1,5 Std. im Wasser)' }, { b: '5 Tage', s: 'Camp · 5 × 2 Std.' }, { b: '38 €', s: 'ab, pro Person' }], imgAlt: 'Schüler der Coco Surf School blicken auf den Ozean bei Seignosse', badge1: 'Surfcamps', badge2: 'kleine Gruppe · privat oder Gruppe' },
       trust: [{ ic: '👥', b: 'Kleine Gruppen', s: 'Max. 6 im Deluxe-Kurs · größere Gruppe möglich' }, { ic: '🏄‍♀️', b: 'Diplomierte Coaches', s: 'ISA- &amp; FR-zertifizierte Coaches' }, { ic: '🩱', b: 'Material inklusive', s: 'Board &amp; Neoprenanzug gestellt' }, { ic: '📍', b: 'Mobile Schule', s: 'Der beste Spot für dein Niveau' }],
@@ -28,7 +37,8 @@ export default {
       cta: { h: 'Lust, mit uns zu surfen?', p: 'Kleine Gruppen, alle Niveaus, Board &amp; Neoprenanzug inklusive. Schreib uns — wir antworten dir gerne.', b1: 'Kurs buchen', b2: 'Schreib uns auf WhatsApp' },
     },
     lessons: {
-      title: 'Surfkurse &amp; Preise — Coco Surf School Hossegor &amp; Seignosse', desc: 'Surfkurse in den Landes: Deluxe-Gruppe (max. 6) ab 44 €, Gruppe ab 38 €, Privat ab 130 €. Board &amp; Neoprenanzug inklusive, 1,5 Std.', h1: 'Surfkurse', crumb: 'Kurse &amp; Preise',
+      whoFor: WHO,
+      title: 'Surfcamp &amp; Surfkurse: Preise — Coco Surf School', desc: 'Surfkurse und 5-Tage-Surfcamp in den Landes: Deluxe-Gruppe (max. 6) ab 44 €, Gruppe ab 38 €, Privat ab 130 €. Unterricht auch auf Deutsch, Material inklusive.', h1: 'Surfkurse', crumb: 'Kurse &amp; Preise',
       eyebrow: 'Die Formeln &amp; Preise', h1html: 'Wähle den Kurs, der zu dir <em>passt</em>', lead: 'Alle Kurse dauern 1,5 Std. im Wasser — rechne mit ±2 Std. gesamt (An-/Abfahrt und Umziehen). Board und Neoprenanzug inklusive. Die Kurszeiten hängen von den Gezeiten, den Ozeanbedingungen und deinem Niveau ab.', cta1: 'Kurs buchen', cta2: 'Schreib uns auf WhatsApp',
       cards: CARDS, note: '<strong>Gut zu wissen —</strong> Board und Neoprenanzug sind immer inklusive. Dauer: 1,5 Std. pro Session — rechne mit ±2 Std. gesamt (An-/Abfahrt und Umziehen).',
       rates: { eyebrow: 'Preise', title: 'Klare Preise, alles inklusive', lead: 'Board und Neoprenanzug inklusive · ±2 Std. pro Kurs (1,5 Std. im Wasser) · „p.P.“ = pro Person.', cards: [
@@ -81,13 +91,13 @@ export default {
       ],
     },
     hossegor: {
-      title: 'Surfkurse in Hossegor — Coco Surf School | Alle Niveaus', desc: 'Surfkurse in Hossegor mit Coco Surf School. Kleine Gruppen (max. 6), Board &amp; Neoprenanzug inklusive, diplomierte Coaches.', h1: 'Surfkurse in Hossegor', crumb: 'Surfen in Hossegor', ogImage: 'owner-hossegor.jpg',
+      title: 'Surfcamp &amp; Surfkurse Hossegor — Coco Surf School', desc: 'Surfkurse in Hossegor mit Coco Surf School. Kleine Gruppen (max. 6), Board &amp; Neoprenanzug inklusive, diplomierte Coaches.', h1: 'Surfkurse in Hossegor', crumb: 'Surfen in Hossegor', ogImage: 'owner-hossegor.jpg',
       eyebrow: 'Landes · Frankreich', h1html: 'Surfkurse in <em>Hossegor</em>', lead: 'Komm mit uns in Hossegor surfen! Lerne surfen in einer der bekanntesten Surfstädte Europas. Kleine Gruppen von maximal 6 in der Deluxe-Formel, Board und Neoprenanzug inklusive, mit diplomierten Coaches.', cta1: 'Kurs buchen', cta2: 'Preise ansehen', img: 'owner-hossegor.jpg', imgAlt: 'Surfer an einem Strand von Hossegor',
       body: '<p class="lead">Hossegor ist das pulsierende Herz des Surfens in den Landes, eine europäische Referenz für Beach Breaks. Coco Surf School ist eine mobile Schule zwischen Hossegor und Seignosse: Wir wählen den besten Spot je nach deinem Niveau und den Bedingungen des Tages.</p><h2>Warum in Hossegor surfen lernen?</h2><ul class="ticks"><li>Atlantische Beach Breaks für jedes Niveau, vom sanften Weißwasser für Einsteiger bis zu kräftigeren Peaks.</li><li>Eine ganz auf Surfen ausgerichtete Stadt, ideal für einen Aufenthalt mit den Füßen im Wasser.</li><li>Breite Sandstrände einen Steinwurf vom Ozean entfernt.</li></ul><h2>Kurse für jedes Niveau</h2><p>Noch nie gesurft oder Lust, dich zu verbessern? Jede Session passt sich dir an. Die Kurse dauern 1,5 Std., Board und Neoprenanzug inklusive, in Gruppen von maximal 6 (8 auf Anfrage).</p><h2>Gut zu wissen</h2><p>Der beste Spot — Hossegor, Seignosse oder Capbreton — wird je nach Gezeiten und Wellenbedingungen gewählt. Im Sommer ist die Schule in Seignosse, Les Bourdaines.</p>',
       aside: { h: 'In Hossegor buchen', p: 'Kleine Gruppen · alle Niveaus · Material inklusive.', b1: 'Kurs buchen', b2: 'WhatsApp' },
     },
     seignosse: {
-      title: 'Surfkurse in Seignosse — Coco Surf School | Les Bourdaines', desc: 'Surfkurse in Seignosse (Les Bourdaines) mit Coco Surf School. Sanfte Wellen zum Einsteigen, kleine Gruppen (max. 6), Material inklusive.', h1: 'Surfkurse in Seignosse', crumb: 'Surfen in Seignosse', ogImage: 'a29fce_571dd78100a24c038429f1bfaf22b936.jpg',
+      title: 'Surfcamp &amp; Surfkurse Seignosse — Coco Surf School', desc: 'Surfkurse in Seignosse (Les Bourdaines) mit Coco Surf School. Sanfte Wellen zum Einsteigen, kleine Gruppen (max. 6), Material inklusive.', h1: 'Surfkurse in Seignosse', crumb: 'Surfen in Seignosse', ogImage: 'a29fce_571dd78100a24c038429f1bfaf22b936.jpg',
       eyebrow: 'Landes · Frankreich', h1html: 'Surfkurse in <em>Seignosse</em>', lead: 'Unser Sommercamp an Les Bourdaines: schöne, sanfte und sandige Beach Breaks, perfekt zum Lernen. Kleine Gruppen von maximal 6, Board und Neoprenanzug inklusive.', cta1: 'Kurs buchen', cta2: 'Preise ansehen', img: 'a29fce_571dd78100a24c038429f1bfaf22b936.jpg', imgAlt: 'Der Strand Les Bourdaines in Seignosse',
       body: '<p class="lead">Seignosse, direkt nördlich von Hossegor, bietet einige der einladendsten Strände der Landes. Im Sommer ist Coco Surf School an Les Bourdaines — ein breiter Sandstrand, an dem das Weißwasser ideal für deine ersten Wellen ist.</p><h2>Warum in Seignosse surfen lernen?</h2><ul class="ticks"><li>Sandige Beach Breaks an Les Bourdaines, sanft für Anfänger und Fortgeschrittene.</li><li>Eine ruhigere und natürlichere Umgebung als die Stadtstrände.</li><li>Das Sommercamp der Schule: Kurse leicht zu organisieren.</li></ul><h2>Kurse für jedes Niveau</h2><p>Von deinen ersten Wellen im Weißwasser bis zu deinen ersten Take-offs auf der grünen Welle passt sich jede Session dir an. Die Kurse dauern 1,5 Std., Board und Neoprenanzug inklusive, in kleinen Gruppen von maximal 6. Größere Gruppen sind natürlich auch möglich.</p><h2>Gut zu wissen</h2><p>Mobile Schule zwischen Seignosse, Hossegor und Capbreton: Wir wählen den besten Spot je nach deinem Niveau und den Bedingungen des Tages.</p>',
       aside: { h: 'In Seignosse buchen', p: 'Kleine Gruppen · alle Niveaus · Material inklusive.', b1: 'Kurs buchen', b2: 'WhatsApp' },
@@ -111,7 +121,7 @@ export default {
       outro: 'Noch eine Frage? Schreib uns — wir antworten immer.',
       faq: [
         { g: 'Bevor du anfängst', q: 'Muss man schwimmen können, um einen Surfkurs zu machen?', a: 'Als Erwachsener ja: Du solltest schwimmen können. Für ganz kleine Kinder von 5 bis 9 Jahren ist es nicht nötig — in dem Alter bleiben wir im Weißwasser nahe am Ufer und gehen ohnehin nie in tiefes Wasser.' },
-        { g: 'Bevor du anfängst', q: 'Ab welchem Alter können Kinder mitmachen?', a: 'Ab etwa 5 oder 6 Jahren, je nachdem, wie gern das Kind mitmachen möchte und wie weit es entwickelt ist. Jedes Kind ist anders.' },
+        { g: 'Bevor du anfängst', q: 'Ab welchem Alter können Kinder mitmachen?', a: 'Normalerweise ab 6 Jahren, aber das hängt wirklich vom Kind ab. Neoprenanzüge gibt es ab Größe 6 Jahre.' },
         { g: 'Bevor du anfängst', q: 'Bin ich zu alt, um noch surfen zu lernen?', a: 'Man ist nie zu alt, um surfen zu lernen. Viele meiner Schülerinnen und Schüler fangen nach 40 oder 50 an und erleben die schönste Zeit ihres Lebens. Also nicht zögern: mit guter Begleitung haben wir riesigen Spaß. Es geht nicht darum, der Beste zu sein, es geht ums Vergnügen — wie wir sagen: the best surfer is the one having the most fun. Surfer von 5 bis 120 Jahren sind willkommen.' },
         { g: 'Bevor du anfängst', q: 'Wie bereite ich mich auf meine Surfkurse vor?', a: 'Je fitter du bist, desto leichter fällt das Surfenlernen. Du kannst dich vorbereiten, indem du vorher im Fitnessstudio mit einem Personal Trainer trainierst oder einfach regelmäßig schwimmen gehst.' },
         { g: 'Dein Kurs', q: 'Wie viele Kurse braucht man, bis man auf einer Welle steht?', a: 'Wir empfehlen mindestens 3 Kurse, damit das Aufstehen im Weißwasser regelmäßig klappt, und einen 5-Tage-Kurs, wenn du es wirklich beherrschen willst — mit der Chance, am Ende des Kurses deine erste ungebrochene Welle zu surfen.' },

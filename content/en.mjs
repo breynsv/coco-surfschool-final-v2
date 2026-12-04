@@ -5,6 +5,14 @@ const CARDS = [
   { img: 'lesson-prive.jpg', alt: 'A surfer riding a beautiful green wave', title: 'Private lesson', from: 'from €130', p: 'A lesson just for you, as a couple, with family or friends. An instructor fully dedicated to your progression.', chips: ['Your own group · 1–7', '±2h total', 'Tailor-made'] },
   { img: 'lesson-team.jpg', alt: 'Colleagues heading to the ocean with their boards', title: 'Companies &amp; team building', from: 'on request', p: 'A sporty day out with your colleagues! Team spirit, stress relief, smiles and fun all round.', chips: ['On request', 'Team bonding'] },
 ];
+const WHO = { eyebrow: 'Who it’s for', title: 'A lesson for every surfer', lead: 'From your very first lesson to fine-tuning your surfing: Annelies adapts the lesson to your level.', points: [
+  { h: 'Beginners', p: 'Never stood on a board? We start on the beach and guide you from your first wave.' },
+  { h: 'Advanced surfers', p: 'Technique, manoeuvres, generating speed and positioning in the line-up. Video coaching is possible.' },
+  { h: 'Children', p: 'Children from about 6, depending on the child. Wetsuits are available from size 6 years.' },
+  { h: 'Adults', p: 'You are never too old to learn to surf. We adapt the pace and exercises to you.' },
+  { h: 'Families', p: 'Children can take a lesson at the same time as their parents, when the parents also take a lesson.' },
+  { h: 'Private lessons', p: 'A lesson just for you, as a couple, with family or with friends.' },
+] };
 export default {
   waText: 'Hello Coco Surf School, I’d love to book a surf lesson.',
   ui: {
@@ -14,6 +22,7 @@ export default {
   },
   pages: {
     home: {
+      whoFor: WHO,
       title: 'Coco Surf School — Learn to surf in Hossegor &amp; Seignosse',
       desc: 'Surf school in Seignosse &amp; Hossegor, France. Small-group lessons of max 6 people, calm and easy, board and wetsuit included.',
       jsonld: { '@context': 'https://schema.org', '@type': 'SportsActivityLocation', name: 'Coco Surf School', description: 'Surf school in Seignosse and Hossegor (Landes, France), small-group lessons of maximum 6 people.', url: 'https://www.coco-surfschool.com/en/', telephone: '+33647454265', email: 'cocobosurfschool@gmail.com', priceRange: '€40–€310', areaServed: ['Seignosse', 'Hossegor', 'Capbreton', 'Les Landes'], address: { '@type': 'PostalAddress', addressLocality: 'Seignosse', addressRegion: 'Landes', postalCode: '40510', addressCountry: 'FR' } },
@@ -29,6 +38,7 @@ export default {
       cta: { h: 'Fancy surfing with us?', p: 'Small groups, all levels, board & wetsuit included. Write to us — we’ll be happy to reply.', b1: 'Book a lesson', b2: 'Message us on WhatsApp' },
     },
     lessons: {
+      whoFor: WHO,
       title: 'Surf lessons &amp; rates — Coco Surf School Hossegor &amp; Seignosse', desc: 'Surf lessons in the Landes: deluxe group (max 6) from €44, group from €38, private from €130. Board & wetsuit included, 1h30.', h1: 'Surf lessons', crumb: 'Lessons & rates',
       eyebrow: 'The formulas &amp; rates', h1html: 'Choose the lesson that <em>suits you</em>', lead: 'All lessons last 1h30 in the water — allow ±2h in total (travel and changing included). Board and wetsuit included. Lesson hours depend on the tide, ocean conditions and your level.', cta1: 'Book a lesson', cta2: 'Message us on WhatsApp',
       cards: CARDS, note: '<strong>Good to know —</strong> board and wetsuit are always included. Duration: 1h30 per session — allow ±2h in total (travel and changing included).',
@@ -121,7 +131,7 @@ export default {
       outro: 'Another question? Send us a message — we always reply.',
       faq: [
         { g: 'Before you start', q: 'Do you need to be able to swim to take a surf lesson?', a: 'As an adult, yes: you need to be able to swim. For very young children, from 5 to 9, it is not necessary — at that age we stay in the whitewater close to shore and we never go into deep water anyway.' },
-        { g: 'Before you start', q: 'From what age can children join a lesson?', a: 'From about 5 or 6, depending on how keen the child is to join in and on how they are developing. Every child is different.' },
+        { g: 'Before you start', q: 'From what age can children join a lesson?', a: 'Normally from 6, but it really depends on the child. Wetsuits are available from size 6 years.' },
         { g: 'Before you start', q: 'Am I too old to learn to surf?', a: 'You are never too old to learn to surf. Many of my students start after 40 or 50 and have the time of their lives. Do not hesitate: with the right coaching we have an enormous amount of fun. It is not about being the best, it is about enjoying yourself — as we say, the best surfer is the one having the most fun. Surfers from 5 to 120 welcome.' },
         { g: 'Before you start', q: 'How can I prepare for my surf lessons?', a: 'The fitter you are, the easier learning to surf becomes. You can prepare by training in a gym with a personal coach beforehand, or simply by swimming regularly before you come.' },
         { g: 'Your lesson', q: 'How many lessons before I can stand up on a wave?', a: 'We recommend a minimum of 3 lessons to get standing up in the whitewater reliably, and a 5-day course if you really want to master it — with, at the end of the course, the chance to surf your first unbroken wave.' },

@@ -5,6 +5,14 @@ const CARDS = [
   { img: 'lesson-prive.jpg', alt: 'Une surfeuse sur une belle vague verte', title: 'Cours privé', from: 'dès 130 €', p: 'Un cours rien que pour vous, en couple, en famille ou entre amis. Un moniteur entièrement dédié à votre progression.', chips: ['Votre propre groupe · 1–7', '±2h total', 'Sur mesure'] },
   { img: 'lesson-team.jpg', alt: 'Des collègues rejoignent l’océan avec leurs planches', title: 'Entreprises & team building', from: 'sur demande', p: 'Une sortie sportive entre collègues ! Esprit d’équipe, anti-stress, sourires et fun au rendez-vous.', chips: ['Sur demande', 'Cohésion'] },
 ];
+const WHO = { eyebrow: 'Pour qui ?', title: 'Un cours pour chaque surfeur', lead: 'Du tout premier cours au perfectionnement : Annelies adapte le cours à votre niveau.', points: [
+  { h: 'Débutants', p: 'Jamais monté sur une planche ? On commence sur la plage et on vous accompagne dès votre première vague.' },
+  { h: 'Surfeurs avancés', p: 'Technique, manœuvres, vitesse et placement dans le line-up. Possible avec un coaching vidéo.' },
+  { h: 'Enfants', p: 'Les enfants à partir de 6 ans, selon l’enfant. Combinaisons disponibles dès la taille 6 ans.' },
+  { h: 'Adultes', p: 'On n’est jamais trop âgé pour apprendre à surfer. Le rythme et les exercices s’adaptent à vous.' },
+  { h: 'Familles', p: 'Les enfants peuvent surfer en même temps que leurs parents, si les parents prennent aussi un cours.' },
+  { h: 'Cours privés', p: 'Un cours rien que pour vous, en couple, en famille ou entre amis.' },
+] };
 export default {
   waText: 'Bonjour Coco Surf School, j’aimerais réserver un cours de surf.',
   ui: {
@@ -14,6 +22,7 @@ export default {
   },
   pages: {
     home: {
+      whoFor: WHO,
       title: 'Coco Surf School — Cours de surf à Hossegor &amp; Seignosse',
       desc: 'École de surf à Seignosse &amp; Hossegor, France. Des cours en petits groupes de max 6 personnes, tout en douceur, planche et combinaison incluses.',
       jsonld: { '@context': 'https://schema.org', '@type': 'SportsActivityLocation', name: 'Coco Surf School', description: 'École de surf à Seignosse et Hossegor (Landes, France), cours en petits groupes de maximum 6 personnes.', url: 'https://www.coco-surfschool.com/fr/', telephone: '+33647454265', email: 'cocobosurfschool@gmail.com', priceRange: '€40–€310', areaServed: ['Seignosse', 'Hossegor', 'Capbreton', 'Les Landes'], address: { '@type': 'PostalAddress', addressLocality: 'Seignosse', addressRegion: 'Landes', postalCode: '40510', addressCountry: 'FR' } },
@@ -29,6 +38,7 @@ export default {
       cta: { h: 'Envie de surfer avec nous ?', p: 'Petits groupes, tous niveaux, planche & combinaison incluses. Écrivez-nous — on vous répond avec plaisir.', b1: 'Réserver un cours', b2: 'Nous écrire sur WhatsApp' },
     },
     lessons: {
+      whoFor: WHO,
       title: 'Cours de surf &amp; tarifs — Coco Surf School Hossegor &amp; Seignosse', desc: 'Cours de surf dans les Landes : collectif deluxe (max 6) dès 44 €, collectif dès 38 €, privé dès 130 €. Planche & combinaison incluses, 1h30.', h1: 'Cours de surf', crumb: 'Cours & tarifs',
       eyebrow: 'Les formules &amp; tarifs', h1html: 'Choisissez le cours qui vous <em>ressemble</em>', lead: 'Tous les cours durent 1h30 dans l’eau — comptez ±2h au total (déplacement et change compris). Planche et combinaison incluses. Les horaires dépendent de la marée, des conditions de l’océan et de votre niveau.', cta1: 'Réserver un cours', cta2: 'Nous écrire sur WhatsApp',
       cards: CARDS, note: '<strong>Bon à savoir —</strong> planche et combinaison sont toujours incluses. Durée : 1h30 par session — comptez ±2h au total (déplacement et change compris).',
@@ -121,7 +131,7 @@ export default {
       outro: 'Une autre question ? Écrivez-nous, on vous répond toujours.',
       faq: [
         { g: 'Avant de commencer', q: 'Faut-il savoir nager pour prendre un cours de surf ?', a: 'Pour les adultes, oui : il faut savoir nager. Pour les tout-petits, de 5 à 9 ans, ce n’est pas nécessaire — à cet âge nous restons dans la mousse près du bord et nous n’allons de toute façon pas en eau profonde.' },
-        { g: 'Avant de commencer', q: 'À partir de quel âge les enfants peuvent-ils surfer ?', a: 'À partir de 5 ou 6 ans, selon l’envie de l’enfant de se lancer et selon son développement. Chaque enfant est différent.' },
+        { g: 'Avant de commencer', q: 'À partir de quel âge les enfants peuvent-ils surfer ?', a: 'À partir de 6 ans en général, mais cela dépend vraiment de l’enfant. Des combinaisons existent dès la taille 6 ans.' },
         { g: 'Avant de commencer', q: 'Suis-je trop vieux pour apprendre à surfer ?', a: 'On n’est jamais trop vieux pour apprendre à surfer. Beaucoup de mes élèves commencent après 40 ou 50 ans et passent le meilleur moment de leur vie. Il ne faut pas hésiter : bien accompagné, on s’amuse énormément. L’idée n’est pas d’être le meilleur, elle est de prendre du plaisir — comme on dit, the best surfer is the one having the most fun. Surfeurs de 5 à 120 ans bienvenus.' },
         { g: 'Avant de commencer', q: 'Comment me préparer avant mes cours de surf ?', a: 'Plus vous êtes en forme, plus l’apprentissage est facile. Vous pouvez préparer vos cours en vous entraînant en salle avec un coach personnel, ou tout simplement en allant nager régulièrement avant votre séjour.' },
         { g: 'Votre cours', q: 'Combien de cours faut-il pour tenir debout sur une vague ?', a: 'Nous conseillons au minimum 3 cours pour se lever régulièrement dans la mousse, et un stage de 5 jours si vous voulez vraiment maîtriser — avec, en fin de stage, la possibilité de surfer votre première vague non déferlée.' },

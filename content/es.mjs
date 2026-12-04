@@ -5,6 +5,14 @@ const CARDS = [
   { img: 'lesson-prive.jpg', alt: 'Una surfista en una bonita ola verde', title: 'Clase privada', from: 'desde 130 €', p: 'Una clase solo para ti, en pareja, en familia o con amigos. Un monitor totalmente dedicado a tu progresión.', chips: ['Tu propio grupo · 1–7', '±2 h en total', 'A medida'] },
   { img: 'lesson-team.jpg', alt: 'Compañeros de trabajo van al océano con sus tablas', title: 'Empresas &amp; team building', from: 'a petición', p: '¡Una salida deportiva entre compañeros! Espíritu de equipo, antiestrés, sonrisas y diversión garantizadas.', chips: ['A petición', 'Cohesión'] },
 ];
+const WHO = { eyebrow: '¿Para quién?', title: 'Una clase para cada surfista', lead: 'Desde tu primera clase hasta perfeccionar tu surf: Annelies adapta la clase a tu nivel.', points: [
+  { h: 'Principiantes', p: '¿Nunca te has subido a una tabla? Empezamos en la playa y te acompañamos desde tu primera ola.' },
+  { h: 'Surfistas avanzados', p: 'Técnica, maniobras, generar velocidad y posicionamiento en el line-up. Es posible con coaching en vídeo.' },
+  { h: 'Niños', p: 'Niños a partir de 6 años, según cada niño. Neoprenos disponibles desde la talla de 6 años.' },
+  { h: 'Adultos', p: 'Nunca es tarde para aprender a surfear. Adaptamos el ritmo y los ejercicios a ti.' },
+  { h: 'Familias', p: 'Los niños pueden dar clase a la vez que sus padres, si los padres también toman una clase.' },
+  { h: 'Clases privadas', p: 'Una clase solo para ti, en pareja, en familia o con amigos.' },
+] };
 export default {
   waText: 'Hola Coco Surf School, me gustaría reservar una clase de surf.',
   ui: {
@@ -14,6 +22,7 @@ export default {
   },
   pages: {
     home: {
+      whoFor: WHO,
       title: 'Coco Surf School — Aprende a surfear en Hossegor &amp; Seignosse',
       desc: 'Escuela de surf en Seignosse &amp; Hossegor, Francia. Clases en grupos pequeños de máx. 6 personas, tranquilas y a medida, tabla y neopreno incluidos.',
       jsonld: { '@context': 'https://schema.org', '@type': 'SportsActivityLocation', name: 'Coco Surf School', description: 'Escuela de surf en Seignosse y Hossegor (Landes, Francia), clases en grupos pequeños de máximo 6 personas.', url: 'https://www.coco-surfschool.com/es/', telephone: '+33647454265', email: 'cocobosurfschool@gmail.com', priceRange: '€40–€310', areaServed: ['Seignosse', 'Hossegor', 'Capbreton', 'Les Landes'], address: { '@type': 'PostalAddress', addressLocality: 'Seignosse', addressRegion: 'Landes', postalCode: '40510', addressCountry: 'FR' } },
@@ -28,6 +37,7 @@ export default {
       cta: { h: '¿Con ganas de surfear con nosotros?', p: 'Grupos pequeños, todos los niveles, tabla &amp; neopreno incluidos. Escríbenos — te respondemos encantados.', b1: 'Reservar una clase', b2: 'Escríbenos por WhatsApp' },
     },
     lessons: {
+      whoFor: WHO,
       title: 'Clases de surf &amp; tarifas — Coco Surf School Hossegor &amp; Seignosse', desc: 'Clases de surf en las Landes: grupo deluxe (máx. 6) desde 44 €, grupo desde 38 €, privado desde 130 €. Tabla &amp; neopreno incluidos, 1h30.', h1: 'Clases de surf', crumb: 'Clases &amp; tarifas',
       eyebrow: 'Las fórmulas &amp; tarifas', h1html: 'Elige la clase que va <em>contigo</em>', lead: 'Todas las clases duran 1h30 en el agua — cuenta con ±2 h en total (desplazamiento y cambio incluidos). Tabla y neopreno incluidos. Los horarios dependen de la marea, las condiciones del océano y tu nivel.', cta1: 'Reservar una clase', cta2: 'Escríbenos por WhatsApp',
       cards: CARDS, note: '<strong>Bueno saberlo —</strong> la tabla y el neopreno siempre están incluidos. Duración: 1h30 por sesión — cuenta con ±2 h en total (desplazamiento y cambio incluidos).',
@@ -111,7 +121,7 @@ export default {
       outro: '¿Otra pregunta? Escríbenos, siempre respondemos.',
       faq: [
         { g: 'Antes de empezar', q: '¿Hay que saber nadar para dar una clase de surf?', a: 'Los adultos sí: hay que saber nadar. Para los más pequeños, de 5 a 9 años, no hace falta — a esa edad nos quedamos en la espuma cerca de la orilla y nunca vamos a aguas profundas.' },
-        { g: 'Antes de empezar', q: '¿A partir de qué edad pueden participar los niños?', a: 'A partir de los 5 o 6 años, según las ganas que tenga el niño de participar y según su desarrollo. Cada niño es diferente.' },
+        { g: 'Antes de empezar', q: '¿A partir de qué edad pueden participar los niños?', a: 'Normalmente a partir de los 6 años, pero depende realmente de cada niño. Hay neoprenos disponibles desde la talla de 6 años.' },
         { g: 'Antes de empezar', q: '¿Soy demasiado mayor para aprender a surfear?', a: 'Nunca se es demasiado mayor para aprender a surfear. Muchos de mis alumnos empiezan después de los 40 o los 50 y se lo pasan como nunca. No hay que dudarlo: con una buena guía nos divertimos muchísimo. No se trata de ser el mejor, se trata de disfrutar — como decimos, the best surfer is the one having the most fun. Surfistas de 5 a 120 años bienvenidos.' },
         { g: 'Antes de empezar', q: '¿Cómo puedo prepararme antes de mis clases de surf?', a: 'Cuanto mejor sea tu forma física, más fácil resulta aprender. Puedes prepararte entrenando antes en un gimnasio con un entrenador personal, o simplemente nadando con regularidad antes de venir.' },
         { g: 'Tu clase', q: '¿Cuántas clases hacen falta para ponerse de pie en una ola?', a: 'Recomendamos un mínimo de 3 clases para levantarse con regularidad en la espuma, y un curso de 5 días si de verdad quieres dominarlo — con la posibilidad, al final del curso, de surfear tu primera ola sin romper.' },

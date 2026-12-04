@@ -5,6 +5,14 @@ const CARDS = [
   { img: 'lesson-prive.jpg', alt: 'Een surfer op een mooie groene golf', title: 'Privéles', from: 'vanaf €130', p: 'Een les helemaal voor jou, als koppel, met de familie of met vrienden. Een lesgever die zich volledig op jouw progressie richt.', chips: ['Je eigen groep · 1–7', '±2u totaal', 'Op maat'] },
   { img: 'lesson-team.jpg', alt: 'Collega’s op weg naar de oceaan met hun planken', title: 'Bedrijven &amp; teambuilding', from: 'op aanvraag', p: 'Een sportief uitje met de collega’s! Teamspirit, stress onladen, glimlachen én fun gegarandeerd.', chips: ['Op aanvraag', 'Teamspirit'] },
 ];
+const WHO = { eyebrow: 'Voor wie?', title: 'Een les voor elke surfer', lead: 'Van je allereerste les tot verfijnen: Annelies past de les aan je niveau aan.', points: [
+  { h: 'Beginners', p: 'Nog nooit op een board gestaan? We starten op het strand en begeleiden je vanaf je eerste golf.' },
+  { h: 'Gevorderden', p: 'Techniek, manoeuvres, snelheid maken en positionering in de line-up. Mogelijk met videocoaching.' },
+  { h: 'Kinderen', p: 'Kinderen vanaf 6 jaar, afhankelijk van het kind. Wetsuits zijn beschikbaar vanaf maat 6 jaar.' },
+  { h: 'Volwassenen', p: 'Je bent nooit te oud om te leren surfen. Tempo en oefeningen passen we aan jou aan.' },
+  { h: 'Gezinnen', p: 'Kinderen kunnen tegelijk met hun ouders les volgen, als de ouders ook een les nemen.' },
+  { h: 'Privélessen', p: 'Een les enkel voor jou, met z’n tweeën, met het gezin of met vrienden.' },
+] };
 export default {
   waText: 'Hallo Coco Surf School, ik wil graag een surfles boeken.',
   ui: {
@@ -14,6 +22,7 @@ export default {
   },
   pages: {
     home: {
+      whoFor: WHO,
       title: 'Coco Surf School — Leer surfen in Hossegor &amp; Seignosse',
       desc: 'Surfschool in Seignosse &amp; Hossegor, Frankrijk. Lessen in kleine groepjes van max 6 personen, rustig en op maat, board en wetsuit inbegrepen.',
       jsonld: { '@context': 'https://schema.org', '@type': 'SportsActivityLocation', name: 'Coco Surf School', description: 'Surfschool in Seignosse en Hossegor (Landes, Frankrijk), lessen in kleine groepjes van maximum 6 personen.', url: 'https://www.coco-surfschool.com/nl/', telephone: '+33647454265', email: 'cocobosurfschool@gmail.com', priceRange: '€40–€310', areaServed: ['Seignosse', 'Hossegor', 'Capbreton', 'Les Landes'], address: { '@type': 'PostalAddress', addressLocality: 'Seignosse', addressRegion: 'Landes', postalCode: '40510', addressCountry: 'FR' } },
@@ -29,6 +38,7 @@ export default {
       cta: { h: 'Zin om met ons te surfen?', p: 'Kleine groepjes, alle niveaus, board &amp; wetsuit inbegrepen. Schrijf ons — we antwoorden je graag.', b1: 'Boek een les', b2: 'Schrijf ons op WhatsApp' },
     },
     lessons: {
+      whoFor: WHO,
       title: 'Surflessen &amp; tarieven — Coco Surf School Hossegor &amp; Seignosse', desc: 'Surflessen in de Landes: deluxe groep (max 6) vanaf €44, groep vanaf €38, privé vanaf €130. Board &amp; wetsuit inbegrepen, 1u30.', h1: 'Surflessen', crumb: 'Lessen &amp; tarieven',
       eyebrow: 'De formules &amp; tarieven', h1html: 'Kies de les die bij jou <em>past</em>', lead: 'Alle lessen duren 1u30 in het water — reken ±2u in totaal (met verplaatsen en omkleden). Board en wetsuit inbegrepen. De lesuren hangen af van het getij, de oceaancondities en je niveau.', cta1: 'Boek een les', cta2: 'Schrijf ons op WhatsApp',
       cards: CARDS, note: '<strong>Goed om te weten —</strong> board en wetsuit zijn altijd inbegrepen. Duur: 1u30 per sessie — reken ±2u in totaal (met verplaatsen en omkleden).',
@@ -121,7 +131,7 @@ export default {
       outro: 'Nog een vraag? Stuur ons een bericht, we antwoorden altijd.',
       faq: [
         { g: 'Voor je begint', q: 'Moet je kunnen zwemmen om surfles te volgen?', a: 'Als volwassene wel: je moet kunnen zwemmen. Voor heel kleine kinderen van 5 tot 9 jaar hoeft het niet — op die leeftijd blijven we in het schuim dicht bij de kant en gaan we sowieso niet diep.' },
-        { g: 'Voor je begint', q: 'Vanaf welke leeftijd kunnen kinderen meedoen?', a: 'Vanaf 5 à 6 jaar, afhankelijk van hun zin om mee te doen en van hun ontwikkeling. Elk kind is anders.' },
+        { g: 'Voor je begint', q: 'Vanaf welke leeftijd kunnen kinderen meedoen?', a: 'Meestal vanaf 6 jaar, maar het hangt echt af van het kind. Wetsuits zijn beschikbaar vanaf maat 6 jaar.' },
         { g: 'Voor je begint', q: 'Ben ik te oud om nog te leren surfen?', a: 'Je bent nooit te oud om te leren surfen. Veel van mijn leerlingen starten na hun 40 of 50 en hebben the time of their life. Niet twijfelen dus: met de juiste begeleiding hebben we ontzettend veel plezier. Het gaat er niet om de beste te zijn, het gaat om fun — zoals we zeggen: the best surfer is the one having the most fun. Surfers van 5 tot 120 jaar welkom.' },
         { g: 'Voor je begint', q: 'Hoe bereid ik me voor op mijn surflessen?', a: 'Hoe fitter je bent, hoe makkelijker het gaat. Je kan je voorbereiden door vooraf te trainen in een fitness met een personal coach, of gewoon regelmatig te gaan zwemmen voor je vertrekt.' },
         { g: 'Je les', q: 'Hoeveel lessen heb je nodig voor je recht staat op een golf?', a: 'We raden minimum 3 lessen aan om het staan in het schuim regelmatig te laten lukken, en een vijfdaagse stage als je het echt onder de knie wil krijgen — met op het einde van de stage eventueel je eerste ongebroken golf.' },
